@@ -1,0 +1,11 @@
+*.bak
+*.log
+*.tmp
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.github_auto_token
